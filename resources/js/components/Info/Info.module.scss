@@ -1,0 +1,12 @@
+.InfoWrapper {
+    width: 15vw;
+    background-color: #fdfaf9;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    flex-shrink: 0;
+
+    min-width: 300px;
+}
